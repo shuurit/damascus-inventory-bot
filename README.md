@@ -1,6 +1,6 @@
 # damascus-inventory-bot
 
-Watches the [Damascus Gaming MTG Singles (Beta)](https://damascusgaming.myshopify.com/collections/mtg-singles-beta?sort_by=created-descending)
+Watches the [Damascus Gaming Magic: The Gathering Singles (New)](https://damascusgaming.myshopify.com/collections/magic-the-gathering-singles-new?sort_by=created-descending)
 Shopify collection page and posts a Discord notification when something changes.
 
 ## What it tracks

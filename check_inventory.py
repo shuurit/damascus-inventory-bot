@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Checks the Damascus Gaming MTG Singles (Beta) collection page for:
+Checks the Damascus Gaming Magic: The Gathering Singles (New) collection page for:
   - the total product count shown on the page
   - the list of items on page 1 (sorted newest-first)
 and reports any changes to a Discord webhook.
@@ -27,7 +27,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 
 SITE_URL = "https://damascusgaming.myshopify.com"
-COLLECTION_URL = f"{SITE_URL}/collections/mtg-singles-beta?sort_by=created-descending"
+COLLECTION_URL = f"{SITE_URL}/collections/magic-the-gathering-singles-new?sort_by=created-descending"
 SCRYFALL_API = "https://api.scryfall.com/cards/named"
 # Scryfall asks API clients to send a descriptive User-Agent and an Accept header.
 SCRYFALL_HEADERS = {"User-Agent": "damascus-inventory-bot/1.0", "Accept": "application/json"}
